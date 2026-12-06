@@ -1,0 +1,13 @@
+package net.spike.usbtether;
+
+final class ApplePairRecord {
+    static final String HOST_ID = "";
+    static final String SYSTEM_BUID = "";
+
+    static final String HOST_CERTIFICATE = "";
+    static final String HOST_PRIVATE_KEY = "";
+    static final String DEVICE_CERTIFICATE = "";
+    static final String ROOT_CERTIFICATE = "";
+
+    private ApplePairRecord() { }
+}

@@ -1,0 +1,9 @@
+/build/
+/pairing/*
+!/pairing/ApplePairRecord.java.template
+*.keystore
+*.apk
+*.idsig
+.idea/
+*.iml
+local.properties
